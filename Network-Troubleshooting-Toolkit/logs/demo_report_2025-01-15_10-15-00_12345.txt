@@ -1,0 +1,174 @@
+DEMONSTRATION REPORT
+Edited sample with fictional system, network, and firewall details.
+
+============================================
+  NETWORK TROUBLESHOOTING TOOLKIT v2.0
+============================================
+
+[INFO] Cross-platform Linux and macOS diagnostics.
+Session started         : Wed Jan 15 10:15:00 UTC 2025
+
+============================================
+  SYSTEM INFORMATION
+============================================
+
+Operating System        : Debian GNU/Linux 12 (bookworm)
+Package Manager         : apt
+Architecture            : x86_64
+Kernel Version          : 6.1.0-demo-amd64
+Bash Version            : 5.2.15(1)-release
+
+============================================
+  DEPENDENCY CHECK
+============================================
+
+ping                 [INSTALLED]
+traceroute           [INSTALLED]
+nslookup             [INSTALLED]
+dig                  [INSTALLED]
+ip                   [INSTALLED]
+ifconfig             [INSTALLED]
+ss                   [INSTALLED]
+netstat              [INSTALLED]
+nc                   [INSTALLED]
+nft                  [INSTALLED]
+timeout              [INSTALLED]
+
+[SUCCESS] All required tools are ready.
+
+[SUCCESS] Toolkit initialization completed.
+
+Press Enter to continue...
+============================================
+  NETWORK TROUBLESHOOTING TOOLKIT v2.0
+============================================
+
+System                  : Debian GNU/Linux 12 (bookworm)
+Package manager         : apt
+--------------------------------------------
+  1. Network Connectivity
+  2. DNS Diagnostics
+  3. IP Configuration and Routing
+  4. Port Availability
+  5. Firewall Diagnostics
+  6. Full Network Diagnostics
+  7. Diagnostic Reports
+  8. System Dependency Check
+  0. Exit
+--------------------------------------------
+Enter your choice: 
+============================================
+  FIREWALL DIAGNOSTICS
+============================================
+
+Operating system        : Debian GNU/Linux 12 (bookworm)
+[INFO] Read-only firewall inspection.
+
+UFW status              : INACTIVE
+
+firewalld               : NOT INSTALLED
+
+[INFO] NFTABLES SUMMARY
+--------------------------------------------
+Ruleset                 : DETECTED
+Tables                  : 1
+Chains                  : 3
+
+[INFO] Base chain policy preview:
+type filter hook input priority filter; policy drop;
+type filter hook forward priority filter; policy drop;
+type filter hook output priority filter; policy accept;
+
+========== FULL RAW OUTPUT ==========
+UFW STATUS
+Status: inactive
+
+FIREWALLD
+firewalld not installed.
+
+NFTABLES
+table inet demo_filter {
+    chain input {
+        type filter hook input priority filter; policy drop;
+        iifname "lo" accept
+        ct state established,related accept
+        ip protocol icmp accept
+    }
+
+    chain forward {
+        type filter hook forward priority filter; policy drop;
+    }
+
+    chain output {
+        type filter hook output priority filter; policy accept;
+    }
+}
+=====================================
+
+[F] Full raw output | [Enter] Main menu
+Choice: 
+============================================
+  NETWORK TROUBLESHOOTING TOOLKIT v2.0
+============================================
+
+System                  : Debian GNU/Linux 12 (bookworm)
+Package manager         : apt
+--------------------------------------------
+  1. Network Connectivity
+  2. DNS Diagnostics
+  3. IP Configuration and Routing
+  4. Port Availability
+  5. Firewall Diagnostics
+  6. Full Network Diagnostics
+  7. Diagnostic Reports
+  8. System Dependency Check
+  0. Exit
+--------------------------------------------
+Enter your choice: 
+============================================
+  SYSTEM INFORMATION
+============================================
+
+Operating System        : Debian GNU/Linux 12 (bookworm)
+Package Manager         : apt
+Architecture            : x86_64
+Kernel Version          : 6.1.0-demo-amd64
+Bash Version            : 5.2.15(1)-release
+
+============================================
+  DEPENDENCY CHECK
+============================================
+
+ping                 [INSTALLED]
+traceroute           [INSTALLED]
+nslookup             [INSTALLED]
+dig                  [INSTALLED]
+ip                   [INSTALLED]
+ifconfig             [INSTALLED]
+ss                   [INSTALLED]
+netstat              [INSTALLED]
+nc                   [INSTALLED]
+nft                  [INSTALLED]
+timeout              [INSTALLED]
+
+[SUCCESS] All required tools are ready.
+
+Press Enter to continue...
+============================================
+  NETWORK TROUBLESHOOTING TOOLKIT v2.0
+============================================
+
+System                  : Debian GNU/Linux 12 (bookworm)
+Package manager         : apt
+--------------------------------------------
+  1. Network Connectivity
+  2. DNS Diagnostics
+  3. IP Configuration and Routing
+  4. Port Availability
+  5. Firewall Diagnostics
+  6. Full Network Diagnostics
+  7. Diagnostic Reports
+  8. System Dependency Check
+  0. Exit
+--------------------------------------------
+Enter your choice: 
