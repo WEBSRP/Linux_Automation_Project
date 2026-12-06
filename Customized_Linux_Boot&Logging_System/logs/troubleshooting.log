@@ -1,0 +1,16 @@
+Dec 06 22:30:13 whiterose-lubuntu systemd[1]: Starting project5-demo.service - Project 5 Boot Failure Simulation...
+Dec 06 22:30:13 whiterose-lubuntu systemd[1]: project5-demo.service: Main process exited, code=exited, status=1/FAILURE
+Dec 06 22:30:13 whiterose-lubuntu systemd[1]: project5-demo.service: Failed with result 'exit-code'.
+Dec 06 22:30:13 whiterose-lubuntu systemd[1]: Failed to start project5-demo.service - Project 5 Boot Failure Simulation.
+Dec 06 22:31:27 whiterose-lubuntu systemd[1]: Starting project5-demo.service - Project 5 Boot Failure Simulation...
+Dec 06 22:31:27 whiterose-lubuntu systemd[1]: Finished project5-demo.service - Project 5 Boot Failure Simulation.
+Dec 06 22:32:04 whiterose-lubuntu systemd[1]: project5-demo.service: Deactivated successfully.
+Dec 06 22:32:04 whiterose-lubuntu systemd[1]: Stopped project5-demo.service - Project 5 Boot Failure Simulation.
+-- Boot 222426dd56224825b85d835846077c9a --
+Dec 06 22:32:12 whiterose-lubuntu systemd[1]: Starting project5-demo.service - Project 5 Boot Failure Simulation...
+Dec 06 22:32:12 whiterose-lubuntu systemd[1]: Finished project5-demo.service - Project 5 Boot Failure Simulation.
+Dec 06 22:32:17 whiterose-lubuntu systemd[1]: project5-demo.service: Deactivated successfully.
+Dec 06 22:32:17 whiterose-lubuntu systemd[1]: Stopped project5-demo.service - Project 5 Boot Failure Simulation.
+-- Boot a1a9a006150144738d2712b58da94fc9 --
+Dec 06 22:33:18 whiterose-lubuntu systemd[1]: Starting project5-demo.service - Project 5 Boot Failure Simulation...
+Dec 06 22:33:18 whiterose-lubuntu systemd[1]: Finished project5-demo.service - Project 5 Boot Failure Simulation.

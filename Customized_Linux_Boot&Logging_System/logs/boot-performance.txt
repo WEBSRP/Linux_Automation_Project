@@ -1,0 +1,134 @@
+3.983s dev-rfkill.device
+3.982s sys-devices-virtual-misc-rfkill.device
+3.126s dev-vport2p1.device
+3.126s sys-devices-pci0000:00-0000:00:02.2-0000:03:00.0-virtio2-virtio\x2dports-vport2p1.device
+3.126s dev-virtio\x2dports-org.qemu.guest_agent.0.device
+3.068s dev-virtio\x2dports-com.redhat.spice.0.device
+3.068s sys-devices-pci0000:00-0000:00:02.2-0000:03:00.0-virtio2-virtio\x2dports-vport2p2.device
+3.068s dev-vport2p2.device
+2.189s dev-vda1.device
+2.189s dev-disk-by\x2dpartuuid-15a39a90\x2d01.device
+2.189s dev-disk-by\x2duuid-af987dc6\x2d7b5c\x2d4d6b\x2db032\x2dbb2ac0631ecf.device
+2.189s dev-disk-by\x2dpath-virtio\x2dpci\x2d0000:04:00.0\x2dpart1.device
+2.189s dev-disk-by\x2dpath-pci\x2d0000:04:00.0\x2dpart-by\x2dpartuuid-15a39a90\x2d01.device
+2.188s dev-disk-by\x2dlabel-lubuntu_2604.device
+2.188s dev-disk-by\x2dpath-pci\x2d0000:04:00.0\x2dpart-by\x2dlabel-lubuntu_2604.device
+2.188s dev-disk-by\x2ddiskseq-9\x2dpart1.device
+2.188s dev-disk-by\x2dpath-pci\x2d0000:04:00.0\x2dpart-by\x2duuid-af987dc6\x2d7b5c\x2d4d6b\x2db032\x2dbb2ac0631ecf.device
+2.188s sys-devices-pci0000:00-0000:00:02.3-0000:04:00.0-virtio3-block-vda-vda1.device
+2.188s dev-disk-by\x2dpath-pci\x2d0000:04:00.0\x2dpart-by\x2dpartnum-1.device
+2.188s dev-disk-by\x2dpath-pci\x2d0000:04:00.0\x2dpart1.device
+2.161s dev-ttyS0.device
+2.161s sys-devices-pnp0-00:00-00:00:0-00:00:0.0-tty-ttyS0.device
+2.158s dev-disk-by\x2dpath-virtio\x2dpci\x2d0000:04:00.0.device
+2.158s dev-disk-by\x2dpath-pci\x2d0000:04:00.0.device
+2.158s dev-vda.device
+2.158s dev-disk-by\x2ddiskseq-9.device
+2.158s sys-devices-pci0000:00-0000:00:02.3-0000:04:00.0-virtio3-block-vda.device
+2.138s sys-devices-virtual-tty-ttyprintk.device
+2.138s dev-ttyprintk.device
+2.085s sys-devices-platform-serial8250-serial8250:0-serial8250:0.3-tty-ttyS3.device
+2.085s dev-ttyS3.device
+2.072s dev-ttyS2.device
+2.072s sys-devices-platform-serial8250-serial8250:0-serial8250:0.2-tty-ttyS2.device
+2.066s dev-ttyS1.device
+2.066s sys-devices-platform-serial8250-serial8250:0-serial8250:0.1-tty-ttyS1.device
+1.981s sys-module-fuse.device
+1.956s sys-module-configfs.device
+1.634s blueman-mechanism.service
+1.360s apport.service
+1.189s gpu-manager.service
+1.185s networkd-dispatcher.service
+1.027s rsyslog.service
+ 842ms systemd-binfmt.service
+ 836ms accounts-daemon.service
+ 808ms udisks2.service
+ 755ms dracut-initqueue.service
+ 735ms polkit.service
+ 710ms NetworkManager.service
+ 669ms grub2-common.service
+ 568ms grub-initrd-fallback.service
+ 523ms avahi-daemon.service
+ 473ms apparmor.service
+ 472ms dbus.service
+ 469ms initrd-switch-root.service
+ 466ms chrony.service
+ 456ms switcheroo-control.service
+ 438ms systemd-logind.service
+ 395ms systemd-udev-trigger.service
+ 372ms netplan-configure.service
+ 297ms ModemManager.service
+ 252ms NetworkManager-wait-online.service
+ 228ms sysstat.service
+ 216ms systemd-udevd.service
+ 205ms systemd-resolved.service
+ 173ms e2scrub_reap.service
+ 166ms wpa_supplicant.service
+ 155ms systemd-journal-flush.service
+ 118ms keyboard-setup.service
+ 113ms cups.service
+ 104ms systemd-journald.service
+  99ms user@1000.service
+  95ms dracut-shutdown.service
+  94ms dracut-cmdline.service
+  72ms systemd-tmpfiles-setup.service
+  65ms upower.service
+  62ms project5-demo.service
+  55ms plymouth-quit.service
+  55ms sddm.service
+  55ms console-setup.service
+  55ms ufw.service
+  54ms systemd-user-sessions.service
+  53ms systemd-tmpfiles-setup-dev-early.service
+  52ms initrd-cleanup.service
+  52ms openvpn.service
+  49ms systemd-modules-load.service
+  49ms user-runtime-dir@1000.service
+  44ms setvtrgb.service
+  42ms dev-hugepages.mount
+  42ms sys-kernel-debug.mount
+  42ms dev-mqueue.mount
+  42ms plymouth-read-write.service
+  40ms sys-kernel-tracing.mount
+  39ms systemd-remount-fs.service
+  38ms dracut-pre-udev.service
+  36ms systemd-hostnamed.service
+  34ms modprobe@efi_pstore.service
+  34ms tmp.mount
+  32ms systemd-random-seed.service
+  31ms systemd-sysctl.service
+  28ms systemd-tmpfiles-setup-dev.service
+  28ms kmod-static-nodes.service
+  26ms packagekit.service
+  22ms sys-fs-fuse-connections.mount
+  22ms plymouth-switch-root.service
+  20ms systemd-udev-load-credentials.service
+  20ms proc-sys-fs-binfmt_misc.mount
+  19ms rtkit-daemon.service
+  19ms systemd-fsck-root.service
+  14ms initrd-udevadm-cleanup-db.service
+  13ms initrd-parse-etc.service
+  10ms dracut-mount.service
+   8ms dracut-pre-mount.service
+   2ms systemd-sysext.socket
+   1ms polkit-agent-helper.socket
+ 937us systemd-ask-password.socket
+ 823us systemd-mute-console.socket
+ 722us systemd-factory-reset.socket
+ 564us systemd-creds.socket
+ 149us systemd-journald-dev-log.socket
+ 124us spice-vdagentd.socket
+  97us systemd-rfkill.socket
+  96us systemd-journald.socket
+  62us syslog.socket
+  57us avahi-daemon.socket
+  34us dbus.socket
+  34us cups.socket
+  33us systemd-udevd-kernel.socket
+  30us systemd-resolved-monitor.socket
+  27us systemd-hostnamed.socket
+  25us systemd-udevd-varlink.socket
+  25us uuidd.socket
+  24us systemd-logind-varlink.socket
+  20us systemd-resolved-varlink.socket
+  19us systemd-udevd-control.socket

@@ -1,0 +1,10 @@
+[Unit]
+Description=Project 5 Boot Failure Simulation
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/true
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
