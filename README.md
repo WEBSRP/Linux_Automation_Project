@@ -2,6 +2,8 @@
 
 This repository tracks our **L&T EduTech Semester 3** group coursework in Linux automation and system administration. The five projects cover user administration, networking, backups, storage, and boot troubleshooting.
 
+This repository contains the code, configurations, and submission materials for Projects 2 and 5. The other entries outline their coursework objectives.
+
 ## Projects
 
 ### 1. Automated User Management Script
@@ -12,7 +14,7 @@ Build an interactive shell script to create, modify, and remove Linux users and 
 
 Diagnose connectivity, DNS, IP configuration, routing, ports, and firewall settings from an interactive Bash menu. The toolkit saves detailed results in a diagnostic report for each session.
 
-[Project guide](Network-Troubleshooting-Toolkit/project2-readme.md) · [Standalone repository](https://github.com/WEBSRP/Network-Troubleshooting-Toolkit)
+[Project guide](Network-Troubleshooting-Toolkit/project2-readme.md) · [Submission report](Network-Troubleshooting-Toolkit/Project%202%20-%20Network%20Troubleshooting%20Toolkit.pdf)
 
 ### 3. Custom Backup and Restore System Using Cron Jobs
 
@@ -24,7 +26,9 @@ Partition a virtual disk and configure LVM physical volumes, volume groups, and 
 
 ### 5. Customized Linux Boot and Logging System
 
-Configure GRUB and kernel boot parameters, manage system logs with journald and rsyslog, and set up log rotation. Document how to diagnose and recover from common boot failures.
+Customize the GRUB menu and kernel boot parameters in a Lubuntu virtual machine. Keep journal entries across reboots, route and rotate project logs, and diagnose and recover from a simulated systemd service failure.
+
+[Project guide](Customized_Linux_Boot%26Logging_System/README.md) · [Submission report](Customized_Linux_Boot%26Logging_System/Project%205%20-%20Customized%20Linux%20Boot%20and%20Logging%20System.pdf)
 
 ## Related Coursework
 
